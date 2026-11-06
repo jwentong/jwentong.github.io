@@ -107,7 +107,7 @@ My research focuses on LLM-based AI Agent and Multi-Armed Bandit (MAB), with app
 ### What's New
 
 {: .text-justify}
-- [09/2026] We are going to hold the 4rd 6G wireless summit in Hong Kong on Dec. 3-4,  "[IEEE Hong Kong 6G Wireless Summit (IEEE HK6GWS 2026)](https://hk6gws2026.ieee-hk6gws.org/)". Warmly Welcome!
+- [09/2026] We are going to hold the 4th 6G wireless summit in Hong Kong on Dec. 3-4,  "[IEEE Hong Kong 6G Wireless Summit (IEEE HK6GWS 2026)](https://hk6gws2026.ieee-hk6gws.org/)". Warmly Welcome!
 - [09/2026] We have launched WirelessAgent. You can try it on our website. [Try](https://wirelessagent.plus/)!
 - [08/2026] One of our papers, "*XFreq-GS: Cross-Frequency Wireless Radiation Field Reconstruction with 3D Gaussian Splatting*," has been accepted by GLOBECOM 2026. Congrats to Sheng Wang! [Paper](https://arxiv.org/pdf/2605.11432).
 - [07/2026] One of our papers, "*An LLM-Agent-Based Framework for Age of Information Optimization in Heterogeneous Multiple Access Networks*," has been accepted by OJ-COMS. Congrats to Prof. Liu! [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11627917).
