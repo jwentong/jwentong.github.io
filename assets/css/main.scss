@@ -7,3 +7,10 @@ search: false
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+// 桌面端缩小正文右侧留白，保持个人信息侧栏和小屏布局不变。
+@include breakpoint($x-large) {
+  .archive {
+    padding-right: 150px;
+  }
+}

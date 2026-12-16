@@ -34,11 +34,12 @@ My research focuses on LLM-based AI Agent and Multi-Armed Bandit (MAB), with app
 ---
 ### Recent Projects
 
-- **[WirelessAgent: Large language Model Agents for Intelligent Wireless Networks (ChinaComm 2026)](https://github.com/jwentong/WirelessAgent_R1)**  
+- **[WirelessAgent: Large Language Model Agents for Intelligent Wireless Networks (China Communications 2026)](https://wirelessagent.plus/)**
     <div class="highlight-box">
         <p style="text-align: justify;"> This work introduces WirelessAgent, a novel framework that harnesses large language models (LLMs) to create autonomous AI agents for diverse wireless network tasks. It first defines a general framework for WirelessAgent, supported by key components and principles in AI agents. Then, it introduces a basic usage to implement the WirelessAgent based on agentic workflows and the LangGraph architecture. </p>
         <a href="https://arxiv.org/pdf/2505.01074" class="button-link">Read Paper</a>
         <a href="https://github.com/jwentong/WirelessAgent_R1" class="button-link">Github Code</a>
+        <a href="https://wirelessagent.plus/" class="button-link">Try WirelessAgent</a>
   </div>
   <style>
     .highlight-box {
@@ -86,7 +87,7 @@ My research focuses on LLM-based AI Agent and Multi-Armed Bandit (MAB), with app
   </div>
   <p align="center"><img src="assets/images/MLO-JSAC.png" width="800"></p>
 
-- **[WirelessLLM: Empowering Large Language Models Towards Wireless Intelligence (JCIN 2024)](https://arxiv.org/pdf/2405.17053)**  
+- **[WirelessLLM: Empowering Large Language Models Towards Wireless Intelligence (JCIN 2024)](https://arxiv.org/pdf/2405.17053)** — <strong style="color: #c62828;">JCIN Best Paper Award (Oct. 2026)</strong>
     <div class="highlight-box">
         <p style="text-align: justify;"> This paper proposes WirelessLLM, a comprehensive framework for adapting and enhancing LLMs to address the unique challenges and requirements of wireless communication networks. We first identify three foundational principles that underpin WirelessLLM: knowledge alignment, knowledge fusion, and knowledge evolution. Then, we investigate the enabling technologies to build WirelessLLM, including prompt engineering, retrieval augmented generation, tool usage, multi-modal pre-training, and domain-specific fine-tuning. Moreover, we present three case studies to demonstrate the practical applicability and benefits of WirelessLLM for solving typical problems in wireless networks. Finally, we conclude this paper by highlighting key challenges and outlining potential avenues for future research. </p>
         <a href="https://arxiv.org/pdf/2405.17053" class="button-link">Read Paper</a>
@@ -107,11 +108,14 @@ My research focuses on LLM-based AI Agent and Multi-Armed Bandit (MAB), with app
 ### What's New
 
 {: .text-justify}
+- [12/2026] Our paper, "*Wireless Personal Agent: Extending Wireless Intelligence from Networks to Terminals*," has been accepted by IEEE Wireless Communications. Congrats to Jiedan! [Paper](https://arxiv.org/abs/2606.23255).
+- [12/2026] Explore [AgenticClassPilot](https://agenticclasspilot.com/), our AI education platform for teaching and learning, and [WirelessAgent](https://wirelessagent.plus/), our AI assistant for wireless communications. Course resources are available in the Teaching and AI Education section below.
+- [10/2026] <strong style="color: #c62828;">Our paper "WirelessLLM: Empowering Large Language Models Towards Wireless Intelligence" received the JCIN Best Paper Award!</strong> [Paper](https://arxiv.org/abs/2405.17053).
 - [09/2026] We are going to hold the 4th 6G wireless summit in Hong Kong on Dec. 3-4,  "[IEEE Hong Kong 6G Wireless Summit (IEEE HK6GWS 2026)](https://hk6gws2026.ieee-hk6gws.org/)". Warmly Welcome!
 - [09/2026] We have launched WirelessAgent. You can try it on our website. [Try](https://wirelessagent.plus/)!
 - [08/2026] One of our papers, "*XFreq-GS: Cross-Frequency Wireless Radiation Field Reconstruction with 3D Gaussian Splatting*," has been accepted by GLOBECOM 2026. Congrats to Sheng Wang! [Paper](https://arxiv.org/pdf/2605.11432).
 - [07/2026] One of our papers, "*An LLM-Agent-Based Framework for Age of Information Optimization in Heterogeneous Multiple Access Networks*," has been accepted by OJ-COMS. Congrats to Prof. Liu! [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11627917).
-- [07/2026] One of our papers, "*Agentic Peer-to-Peer Networks: From Content Distribution to Capability and Action Sharing*," has been accepted by IEEE Wireless Communications. Congrats to Prof. Wang! [Paper](https://arxiv.org/pdf/2603.03753).
+- [07/2026] One of our papers, "*Agentic Peer-to-Peer Networks: From Content Distribution to Capability and Action Sharing*," has been accepted by IEEE Communications Magazine. Congrats to Prof. Wang! [Paper](https://arxiv.org/pdf/2603.03753).
 - [06/2026] One of our papers, "*Bridging Visual and Wireless Sensing via a Unified Radiation Field for 3D Radio Map Construction*," has been accepted by npj Wireless Technology. Congrats to Chaozhen! [Paper](https://www.nature.com/articles/s44459-026-00067-6).
 - [06/2026] We are organizing the third OPC-AI Agent training camp; you are welcome to visit our webpage and view the registration details. [Website](https://szu-opc-camp.github.io/index.html).
 - [05/2026] I was invited to serve as a technical program committee member for IEEE GlobeCom 2026 SAC - SSC (2026 IEEE Global Communications Conference: Selected Areas in Communications: Satellite and Space Communications).
@@ -155,16 +159,36 @@ My research focuses on LLM-based AI Agent and Multi-Armed Bandit (MAB), with app
 - [03/2022] I received a Postdoctoral Fellowship in the Department of ECE from the Hong Kong University of Science and Technology, supervised by Prof. Jun Zhang. 
 
 ---
-### Selected Publication
+### Teaching and AI Education
+
+I teach undergraduate courses at Shenzhen University and explore how AI agents can support course preparation, interactive learning, and hands-on practice.
+
+- **Modern Switching Principles (现代交换原理), Fall 2026.** Learn digital switching networks and call control through programming experiments. Course labs cover [switching fundamentals](https://github.com/jwentong/modern-switching-experiment-01), [digital switching and bidirectional speech paths](https://github.com/jwentong/Experimenet02-DSNetwork-Bidirectional-Speech), and [user events, number analysis, and call control](https://github.com/jwentong/Experience03-Event-Analysis-Control).
+- **Wireless Communication Technology (无线通信技术), Spring 2026.** Undergraduate teaching in wireless communication principles with practical coursework and project-based learning.
+- **[AgenticClassPilot — AI Education Platform](https://agenticclasspilot.com/).** AI-assisted course preparation and learning, connecting course materials, lesson design, interactive teaching resources, exercises, and student agents. [Visit AgenticClassPilot](https://agenticclasspilot.com/).
+- **[WirelessAgent — Wireless Communications AI Assistant](https://wirelessagent.plus/).** Explore communication concepts, work through exercises, search standards with source references, and discover recent research papers. [Try WirelessAgent](https://wirelessagent.plus/).
+
+---
+### Selected Publications
 
 
 {: .text-justify} 
-1.  J. Tong, W. Guo, J. Shao, Q. Wu, Z. Li, Z. Lin, and J. Zhang, "WirelessAgent: Large language model agents for intelligent wireless networks," China Communications, Nov. 2025. [Paper](https://arxiv.org/pdf/2505.01074), [Code](https://github.com/jwentong/WirelessAgent_R1), [Canvas](https://poe.com/WirelessAgent-EN02), and [Video](https://youtu.be/4fqADkT_XMc).
+1.  J. Tan, F. Liu, J. Tong, S. Zhang, J. Zhang, and W. S. Wong, "Wireless Personal Agent: Extending Wireless Intelligence from Networks to Terminals," IEEE Wireless Communications, accepted, 2026. [Paper](https://arxiv.org/abs/2606.23255).
+1.  F. Liu, E. Zhu, J. Tan, J. Tong, T. Wang, and S. Zhang, "An LLM-Agent-Based Framework for Age of Information Optimization in Heterogeneous Multiple Access Networks," IEEE Open Journal of the Communications Society, 2026. [Paper](https://ieeexplore.ieee.org/document/11627917).
+1.  T. Wang, L. You, J. Tong, C. Zhao, and S. Zhang, "Agentic Peer-to-Peer Networks: From Content Distribution to Capability and Action Sharing," IEEE Communications Magazine, early access, pp. 1–7, Oct. 2026. [Paper](https://arxiv.org/abs/2603.03753).
+1.  L. Zhang, S. Lu, J. Tong, C. S. Hong, D. Niyato, and Z. Han, "Toward Energy-Sustainable Networked Blue Economy via Underwater Acoustic Backscatter," IEEE Network, 2026, doi: 10.1109/MNET.2026.3661180. [Paper](https://doi.org/10.1109/MNET.2026.3661180).
+1.  C. Wen, J. Tong, Z. Lin, C. Bian, and J. Zhang, "Bridging Visual and Wireless Sensing via a Unified Radiation Field for 3D Radio Map Construction," npj Wireless Technology, vol. 2, article 59, 2026. [Paper](https://www.nature.com/articles/s44459-026-00067-6).
+1.  J. Tong, W. Guo, J. Shao, Q. Wu, Z. Li, Z. Lin, and J. Zhang, "WirelessAgent: Large Language Model Agents for Intelligent Wireless Networks," China Communications, vol. 23, no. 3, pp. 265–285, 2026. [Paper](https://arxiv.org/abs/2505.01074), [Code](https://github.com/jwentong/WirelessAgent_R1), [Platform](https://wirelessagent.plus/), and [Video](https://youtu.be/4fqADkT_XMc).
+1.  S. Wang, H. He, C. Wen, J. Tong, X. Li, X. Li, J. Zhang, and S. Jin, "XFreq-GS: Cross-Frequency Wireless Radiation Field Reconstruction with 3D Gaussian Splatting," IEEE Global Communications Conference (GLOBECOM), 2026. [Paper](https://arxiv.org/abs/2605.11432).
+1.  E. Zhu, J. Tan, F. Liu, J. Tong, T. Wang, and S. Zhang, "LLM-Agent-Based Energy-Neutral Random Access for Low-Altitude UAV Localization," IEEE Sensor Array and Multichannel Signal Processing Workshop (SAM), pp. 1–5, 2026. [Paper](https://doi.org/10.1109/SAM68950.2026.11687959).
+1.  R. Xue, J. Tan, F. Liu, J. Tong, T. Wang, and S. Wang, "From Raw Data to Shared 3D Semantics: Task-Oriented Communication for Multi-Robot Collaboration," IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN), 2026. [Paper](https://arxiv.org/abs/2602.08624).
+1.  J. Tong, F. Liu, L. Xv, S. Lu, K. Li, Y. Zhang, Y. Song, Z. Xue, and J. Zhang, "WirelessBench: A Tolerance-Aware LLM Agent Benchmark for Wireless Network Intelligence," arXiv:2603.21251, 2026. [Paper](https://arxiv.org/abs/2603.21251).
+1.  J. Tong, Z. Li, F. Liu, W. Guo, and J. Zhang, "WirelessAgent++: Automated Agentic Workflow Design and Benchmarking for Wireless Networks," arXiv:2603.00501, 2026. [Paper](https://arxiv.org/abs/2603.00501).
 1.  C. Wen, J. Tong, Y. Hu, Z. Lin, and J. Zhang. "Neural Representation for Wireless Radiation Field Reconstruction: A 3D Gaussian Splatting Approach", IEEE Transactions on Wireless Communications, Oct. 2025. [Paper](https://arxiv.org/pdf/2412.04832), [Code](https://github.com/wenchaozheng/WRF-GSplus)
 1.  C. Wen, J. Tong, Y. Hu, Z. Lin, and J. Zhang. "WRF-GS: Wireless Radiation Field Reconstruction with 3D Gaussian Splatting", IEEE International Conference on Computer Communications (INFOCOM), London, UK, 2025. [Paper](https://arxiv.org/pdf/2412.04832), [Code](https://github.com/wenchaozheng/WRF-GSplus)
 1.  S. Lian, J. Tong, J. Zhang, and L. Fu, "Intelligent Channel Allocation for IEEE 802.11be Multi-Link Operation: When MAB Meets LLM" in IEEE Journal on Selected Areas in Communications, May 2025. [Paper](https://www.arxiv.org/abs/2506.04594), [Code](https://github.com/Lianshumin576/MLOandMCTS)
 1.  J. Tong, X. Li, L. Fu, J. Zhang, and K. Letaief, "A Federated Online Restless Bandit Framework for Cooperative Resource Allocation" in IEEE Transactions on Mobile Computing, doi: 10.1109/TMC.2024.3453250, 2024. [Paper](https://arxiv.org/pdf/2406.07992)
-1.  J. Shao, J. Tong, Q. Wu, W. Guo, Z. Li, Z. Lin, and J. Zhang, "WirelessLLM: Empowering Large Language Models Towards Wireless Intelligence" in Journal of Communications and Information Networks, 2024. [Paper](https://arxiv.org/pdf/2405.17053)
+1.  J. Shao, J. Tong, Q. Wu, W. Guo, Z. Li, Z. Lin, and J. Zhang, "WirelessLLM: Empowering Large Language Models Towards Wireless Intelligence" in Journal of Communications and Information Networks, 2024. [Paper](https://arxiv.org/pdf/2405.17053) <strong style="color: #c62828;">JCIN Best Paper Award (Oct. 2026)</strong>
 1.  L. Fu, J. Tong, T. Lin, and J. Zhang,  "Data-Driven Online Resource Allocation for User Experience Improvement in Mobile Edge Clouds," in IEEE Transactions on Wireless Communications, doi: 10.1109/TWC.2024.3403996, 2024. [Paper](https://arxiv.org/pdf/2405.17053)
 1.  J. Tong, Z. Chen, L. Fu, J. Zhang, and Z. Han,  "From Learning to Analytics: Improving Model Efficacy With Goal-Directed Client Selection," in IEEE Transactions on Mobile Computing, doi: 10.1109/TMC.2024.3383038, 2024. [Paper](https://arxiv.org/pdf/2404.04482)
 1.  J. Tong, L. Fu, Y. Wang, and Z. Han, "Model-Based Thompson Sampling for Frequency and Rate Selection in Underwater Acoustic Communications," in IEEE Transactions on Wireless Communications, vol. 22, no. 10, pp. 6946-6961, Oct. 2023. [Paper](https://ieeexplore.ieee.org/document/10061446)
