@@ -9,6 +9,7 @@ This service collects browser events from the personal homepage, stores them in 
 - `schema.sql` defines the D1 tables and indexes.
 - `test/` exercises production queries against SQLite, with isolated fixtures for browser events and external HTTP services.
 - `../assets/js/site-monitor.js` is the homepage collection script.
+- `../website-monitor.md` serves the public entry and privacy notice at `/monitor/`. Its source filename avoids Jekyll's prefix-based exclusion of the backend directory.
 
 The whole `monitor/` directory is excluded from the Jekyll output. `.dev.vars`, environment files, Wrangler state and `node_modules` must never be committed. No Cloudflare account password belongs in this project.
 
