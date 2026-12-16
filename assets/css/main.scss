@@ -14,3 +14,11 @@ search: false
     padding-right: 150px;
   }
 }
+
+.site-monitor-link {
+  display: inline-block;
+  padding: 0.5em 0.8em;
+  border: 1px solid currentColor;
+  border-radius: 0.3em;
+  white-space: nowrap;
+}

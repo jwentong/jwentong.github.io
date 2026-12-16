@@ -27,3 +27,8 @@ codekit-config.json
 .sass-cache
 _asset_bundler_cache
 _site
+
+# Local monitoring credentials and Cloudflare development data
+monitor/.dev.vars*
+monitor/.env*
+monitor/.wrangler/

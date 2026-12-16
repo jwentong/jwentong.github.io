@@ -6,7 +6,7 @@ main:
     url: /service/ 
   - title: "Publication"
     url: /honor/ 
-  - title: "MAB"
+  - title: "Group"
     url: /mab/ 
   - title: "Google Scholar"
     url: https://scholar.google.com/citations?user=4Bvv2zMAAAAJ&hl=zh-CN

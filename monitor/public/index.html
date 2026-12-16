@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>网站监测 · Jingwen Tong</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <section id="login" class="login-shell">
+    <div class="login-card">
+      <span class="eyebrow">JINGWEN TONG · SITE MONITOR</span>
+      <h1>网站监测</h1>
+      <p>访问趋势、内容更新与运行状态，集中查看。</p>
+      <form id="login-form">
+        <label for="password">管理员密钥</label>
+        <input id="password" type="password" required autocomplete="current-password" maxlength="200">
+        <button type="submit">登录看板 <span aria-hidden="true">→</span></button>
+      </form>
+      <p id="login-error" class="error" role="alert"></p>
+      <small>仅站点管理员可访问统计和运行记录。</small>
+    </div>
+  </section>
+
+  <main id="dashboard" hidden>
+    <header class="topbar">
+      <div><span class="eyebrow">JINGWEN TONG</span><h1>网站监测</h1></div>
+      <div class="top-actions"><a href="https://jwentong.github.io/" target="_blank" rel="noopener noreferrer">打开主页 ↗</a><button id="logout" class="secondary">退出登录</button></div>
+    </header>
+    <section class="toolbar" aria-label="筛选条件">
+      <form id="filters"><label>开始日期<input type="date" id="from" required></label><label>结束日期<input type="date" id="to" required></label><button type="submit">查询</button></form>
+      <div class="refresh"><span id="refreshed">尚未读取</span><label><input type="checkbox" id="auto-refresh" checked> 每分钟刷新</label><button id="check" class="secondary">立即检查</button><button id="export" class="secondary">导出访问 CSV</button></div>
+    </section>
+    <p class="muted scope-note">日期范围使用 UTC。访问明细保留 180 天，运行日志保留 90 天。访客按浏览器匿名标识估计，禁用脚本、拦截采集与跨设备访问会影响统计。</p>
+    <p id="error" class="error banner" role="alert" hidden></p>
+    <p id="notice" class="muted" role="status"></p>
+    <nav class="tabs" aria-label="看板模块">
+      <button data-tab="overview" aria-pressed="true">概览</button><button data-tab="events" aria-pressed="false">访问明细</button><button data-tab="updates" aria-pressed="false">更新与发布</button><button data-tab="logs" aria-pressed="false">运行日志</button>
+    </nav>
+    <section id="overview" class="panel">
+      <div class="metrics" id="metrics"></div>
+      <div class="card trend-card"><div class="section-heading"><h2>访问趋势</h2><span class="muted">每日浏览量 · UTC</span></div><div id="trend"></div></div>
+      <div class="breakdowns" id="breakdowns"></div>
+      <div class="card"><div class="section-heading"><h2>最近可用性检查</h2><span id="sync-time" class="muted"></span></div><p class="muted">每 10 分钟检查主页、论文页、团队页、个人介绍及样式文件。此处为抽样可用性记录。</p><div id="health" class="table-scroll"></div></div>
+    </section>
+    <section id="events" class="panel" hidden>
+      <div class="section-heading"><h2>访问与浏览器事件</h2><form class="search-form"><label class="sr-only" for="event-search">搜索页面、浏览器或国家</label><input id="event-search" placeholder="搜索页面、浏览器或国家"><button>搜索</button></form></div>
+      <div id="event-table" class="card table-scroll"></div><div id="event-pager" class="pager"></div>
+    </section>
+    <section id="updates" class="panel" hidden><div class="section-heading"><h2>更新与发布</h2><span class="muted">最近提交、变更文件与发布任务</span></div><p class="muted">每 10 分钟同步公开仓库，初次同步导入最近 20 次提交和 20 次任务，之后持续积累。</p><div id="update-list"></div></section>
+    <section id="logs" class="panel" hidden>
+      <div class="section-heading"><h2>运行日志</h2><label>记录类型<select id="log-type"><option value="logs">服务日志</option><option value="health">可用性检查</option></select></label><form class="search-form"><label class="sr-only" for="log-search">搜索日志</label><input id="log-search" placeholder="搜索消息或页面"><button>搜索</button></form></div>
+      <div id="log-table" class="card table-scroll"></div><div id="log-pager" class="pager"></div>
+    </section>
+    <footer>数据来自启用采集后的真实浏览事件、定时检查和公开仓库记录。历史缺失数据无法补回。前端错误仅记录类型和脚本位置，不采集错误原文、表单内容、完整 IP 或网址查询参数。</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "jwentong-site-monitor",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "vars": { "SITE_ORIGIN": "https://jwentong.github.io", "GITHUB_REPO": "jwentong/jwentong.github.io" },
+  "d1_databases": [{ "binding": "DB", "database_name": "jwentong-site-monitor", "database_id": "5cd518f9-a7fa-4c26-ac0b-a0e6f2cd32a4" }],
+  "ratelimits": [
+    { "name": "COLLECT_LIMITER", "namespace_id": "2026121601", "simple": { "limit": 120, "period": 60 } },
+    { "name": "LOGIN_LIMITER", "namespace_id": "2026121602", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "triggers": { "crons": ["*/10 * * * *"] },
+  "observability": { "enabled": true }
+}

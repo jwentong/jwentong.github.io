@@ -19,6 +19,9 @@
 {% endif %}
 
 {% include analytics.html %}
+{% if site.monitor_url and site.monitor_url != '' %}
+  <script src="{{ '/assets/js/site-monitor.js' | relative_url }}" data-endpoint="{{ site.monitor_url | escape }}" defer></script>
+{% endif %}
 {% include /comments-providers/scripts.html %}
 
 {% if site.after_footer_scripts %}
