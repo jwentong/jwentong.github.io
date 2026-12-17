@@ -22,3 +22,29 @@ search: false
   border-radius: 0.3em;
   white-space: nowrap;
 }
+
+.news-window {
+  box-sizing: border-box;
+  margin: 1em 0 1.5em;
+  padding: 0 1em;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  border: 1px solid $border-color;
+  border-radius: 0.35em;
+
+  &:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 3px;
+  }
+
+  > ul {
+    margin: 0;
+    padding-left: 1.3em;
+
+    > li {
+      margin: 0;
+      padding: 0.65em 0;
+    }
+  }
+}
