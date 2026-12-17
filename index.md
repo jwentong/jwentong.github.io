@@ -25,29 +25,9 @@ My research focuses on 3D radio map construction, large language model-based age
 ---
 ### Research Topics
 
-#### 3D Radio Map Construction
-
-{: .text-justify}
-We study how 3D Gaussian Splatting (3D-GS) and radiance-field-inspired reconstruction can be used to build high-precision 3D radio maps. Our research models the spatial structure of wireless propagation from available measurements, with the goal of predicting radio characteristics at additional locations and supporting efficient wireless environment modeling.
-
-{: .text-justify}
-Our work progresses from wireless radiation field reconstruction in WRF-GS to unified visual and wireless sensing for 3D radio map construction. We also investigate cross-frequency reconstruction through XFreq-GS, connecting shared scene structure with frequency-dependent propagation characteristics. These directions support channel characterization, network planning, and vision-wireless integrated sensing.
-
-#### Large Language Model-based Agent
-
-{: .text-justify}
-We explore how large language models (LLMs) can support agent workflows that interpret wireless tasks, retrieve domain knowledge, use computational tools, and act on feedback. We are particularly interested in automating decision-making and resource management in wireless networks, including intent-driven network slicing and personalized terminal-side services.
-
-{: .text-justify}
-WirelessLLM examines the foundations of adapting LLMs to wireless intelligence, while WirelessAgent develops domain-specific agent workflows. WirelessAgent++ studies automated workflow design, and WirelessBench evaluates knowledge reasoning, tool use, and multi-step decisions with tolerance-aware scoring. Wireless Personal Agent extends this direction toward user preferences and terminal-side resource management. We also study wireless support for LLM services through dedicated network slicing.
-
-#### Sequential Decision-Making and Resource Allocation
-
-{: .text-justify}
-We use Multi-Armed Bandits (MAB) and online learning to study wireless resource allocation when rewards, channel conditions, or user demands are initially unknown or evolve over time. The central challenge is to balance exploration and exploitation while learning from limited feedback and managing the cost of measurements and trial decisions.
-
-{: .text-justify}
-Our work covers cooperative allocation with restless bandits, frequency and rate selection in underwater acoustic communications, WiFi 7 multi-link channel allocation, edge resource allocation, and scheduling. We also combine LLM guidance with bandit-based search to explore large configuration spaces. Our goal is to build learning systems that make sequential decisions under uncertainty, explore large action spaces efficiently, and achieve robust performance in real-world applications.
+- **3D Radio Map Construction** — We leverage 3D Gaussian Splatting and field reconstruction to build high-precision radio maps and enable vision-wireless integrated sensing.
+- **Large Language Model-based Agent** — We develop LLM-based agent workflows to automate wireless decision-making, network slicing, and resource management.
+- **Sequential Decision-Making and Resource Allocation** — We use Multi-Armed Bandits to learn under uncertainty, explore large action spaces efficiently, and optimize wireless resources.
 
 ---
 ### Open Positions and Graduate Opportunities

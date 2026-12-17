@@ -33,29 +33,29 @@ Our projects span network-side resource management and terminal-side personalize
 
 ### Research
 
-#### Multi-Armed Bandits for Wireless Decision-Making
+#### 3D Radio Map Construction
 
-Multi-armed bandits (MABs) provide a framework for learning to make sequential decisions from limited feedback. At each step, a learner selects an action and observes its outcome, while the outcomes of unselected actions are generally unavailable. The learner balances exploring uncertain actions with exploiting actions that have performed well. Two important objectives are limiting the cumulative loss from suboptimal decisions and identifying a good action with a limited number of observations.
+Radio maps describe how wireless signals vary across an environment and support channel characterization, network planning, and environment-aware communications. Building these maps from dense measurements can be expensive, especially when the transmitter or receiver location changes or several frequency bands need to be considered.
 
-Wireless systems provide a natural setting for these questions. A device may need to select a channel, choose a transmission rate, or allocate resources without knowing every link's current quality. Measurements and trial transmissions consume time and resources, and the underlying conditions can change as users move or traffic varies. These constraints motivate algorithms that learn efficiently while making useful operational decisions.
+We study how 3D Gaussian Splatting (3D-GS) and radiance-field-inspired reconstruction can be used to build high-precision 3D radio maps. Our research models the spatial structure of wireless propagation from available measurements, with the goal of predicting radio characteristics at additional locations and supporting efficient wireless environment modeling.
 
-Our work studies cooperative resource allocation with restless bandits, frequency and rate selection in underwater acoustic communications, and channel allocation in WiFi 7 multi-link networks. We also investigate how LLM guidance can support bandit-based search, combining domain knowledge with learning from network observations. This connects statistical exploration with structured search over large sets of possible network configurations.
+Our work progresses from wireless radiation field reconstruction in WRF-GS to unified visual and wireless sensing for 3D radio map construction. We also investigate cross-frequency reconstruction through XFreq-GS, connecting shared scene structure with frequency-dependent propagation characteristics. These directions support channel characterization, network planning, and vision-wireless integrated sensing.
+
+In WRF-GS, spatial Gaussian primitives and learned propagation models represent the wireless radiation field and support spatial spectrum synthesis at new locations. This connects field reconstruction with efficient queries of wireless environment information.
 
 **Representative work**
 
-- [A Federated Online Restless Bandit Framework for Cooperative Resource Allocation](https://arxiv.org/abs/2406.07992).
-- [Intelligent Channel Allocation for IEEE 802.11be Multi-Link Operation — When MAB Meets LLM](https://arxiv.org/abs/2506.04594). [Code](https://github.com/Lianshumin576/MLOandMCTS).
-- [Model-Based Thompson Sampling for Frequency and Rate Selection in Underwater Acoustic Communications](https://ieeexplore.ieee.org/document/10061446).
+- [WRF-GS — Wireless Radiation Field Reconstruction with 3D Gaussian Splatting](https://arxiv.org/abs/2412.04832). [Code](https://github.com/wenchaozheng/WRF-GSplus).
+- [Bridging Visual and Wireless Sensing via a Unified Radiation Field for 3D Radio Map Construction](https://www.nature.com/articles/s44459-026-00067-6).
+- [XFreq-GS — Cross-Frequency Wireless Radiation Field Reconstruction with 3D Gaussian Splatting](https://arxiv.org/abs/2605.11432).
 
-#### LLM Agents for Wireless Networks
+#### Large Language Model-based Agent
 
-LLM-based agents combine language understanding and reasoning with access to tools, domain knowledge, and feedback from their environment. For wireless networks, an agent may interpret a user's request, retrieve relevant technical information, formulate a sequence of steps, and use computational tools to obtain observations or evaluate candidate decisions. The quality of the complete workflow matters because an error in task interpretation or tool use can affect subsequent decisions.
+We explore how large language models (LLMs) can support agent workflows that interpret wireless tasks, retrieve domain knowledge, use computational tools, and act on feedback. We are particularly interested in automating decision-making and resource management in wireless networks, including intent-driven network slicing and personalized terminal-side services.
 
-Our research addresses the foundations, construction, and evaluation of these systems. WirelessLLM discusses knowledge alignment, knowledge fusion, and knowledge evolution as principles for adapting LLMs to wireless tasks. WirelessAgent develops the use of LLM-based agents and domain-specific workflows for wireless networks. WirelessAgent++ further explores automated workflow design, reducing reliance on manually selected prompts and fixed sequences of operations.
+WirelessLLM examines the foundations of adapting LLMs to wireless intelligence, while WirelessAgent develops domain-specific agent workflows. WirelessAgent++ studies automated workflow design, and WirelessBench evaluates knowledge reasoning, tool use, and multi-step decisions with tolerance-aware scoring. Wireless Personal Agent extends this direction toward user preferences and terminal-side resource management. We also study wireless support for LLM services through dedicated network slicing.
 
-Evaluation is another focus. WirelessBench examines wireless agents across domain knowledge reasoning, tool-assisted resource allocation, and multi-step decisions. Its tolerance-aware evaluation accounts for the meaning of numerical errors and the engineering constraints of a task. This helps connect benchmark performance with the requirements of wireless applications.
-
-We also study personalized intelligence on user terminals. Wireless Personal Agent explores how observations of terminal-side behavior and user preferences can inform resource management. This direction connects longer-term learning about a user's needs with the resource decisions made during everyday network use.
+We study knowledge alignment, knowledge fusion, and knowledge evolution as principles for adapting LLMs to wireless tasks. The quality of the complete agent workflow matters because errors in task interpretation or tool use can affect subsequent decisions. Tolerance-aware evaluation accounts for numerical errors and task constraints, while terminal-side personalization connects observations of user behavior with longer-term resource preferences.
 
 **Representative work**
 
@@ -67,16 +67,16 @@ We also study personalized intelligence on user terminals. Wireless Personal Age
 
 Explore [WirelessAgent](https://wirelessagent.plus/), our wireless communications AI assistant for learning communication concepts, working through exercises, searching standards, and discovering research papers.
 
-#### 3D Gaussian Splatting for Radio Maps
+#### Sequential Decision-Making and Resource Allocation
 
-Radio maps describe how wireless signals vary across an environment and support channel characterization, network planning, and environment-aware communications. Building these maps from dense measurements can be expensive, especially when the transmitter or receiver location changes or several frequency bands need to be considered. We study representations that learn spatial structure from available observations and predict radio characteristics at additional locations.
+Multi-armed bandits (MABs) provide a framework for learning to make sequential decisions from limited feedback. At each step, a learner selects an action and observes its outcome, while the outcomes of unselected actions are generally unavailable. Two important objectives are limiting the cumulative loss from suboptimal decisions and identifying a good action with a limited number of observations.
 
-Our work uses 3D Gaussian splatting (3D-GS) to represent wireless radiation fields through spatial Gaussian primitives and learned models of signal propagation. WRF-GS investigates reconstructing these fields from wireless measurements and synthesizing spatial spectra at new locations. The aim is to capture useful propagation structure while making field reconstruction and subsequent queries efficient.
+We use Multi-Armed Bandits (MAB) and online learning to study wireless resource allocation when rewards, channel conditions, or user demands are initially unknown or evolve over time. The central challenge is to balance exploration and exploitation while learning from limited feedback and managing the cost of measurements and trial decisions.
 
-We extend this direction in two ways. Our work on unified visual and wireless sensing investigates how observations from both modalities can contribute to a shared representation for 3D radio map construction. XFreq-GS studies cross-frequency field reconstruction, connecting shared scene structure with frequency-dependent radio characteristics. These studies address how a learned representation can remain useful across locations, sensing modalities, and frequency bands.
+Our work covers cooperative allocation with restless bandits, frequency and rate selection in underwater acoustic communications, WiFi 7 multi-link channel allocation, edge resource allocation, and scheduling. We also combine LLM guidance with bandit-based search to explore large configuration spaces. Our goal is to build learning systems that make sequential decisions under uncertainty, explore large action spaces efficiently, and achieve robust performance in real-world applications.
 
 **Representative work**
 
-- [WRF-GS — Wireless Radiation Field Reconstruction with 3D Gaussian Splatting](https://arxiv.org/abs/2412.04832). [Code](https://github.com/wenchaozheng/WRF-GSplus).
-- [Bridging Visual and Wireless Sensing via a Unified Radiation Field for 3D Radio Map Construction](https://www.nature.com/articles/s44459-026-00067-6).
-- [XFreq-GS — Cross-Frequency Wireless Radiation Field Reconstruction with 3D Gaussian Splatting](https://arxiv.org/abs/2605.11432).
+- [A Federated Online Restless Bandit Framework for Cooperative Resource Allocation](https://arxiv.org/abs/2406.07992).
+- [Intelligent Channel Allocation for IEEE 802.11be Multi-Link Operation — When MAB Meets LLM](https://arxiv.org/abs/2506.04594). [Code](https://github.com/Lianshumin576/MLOandMCTS).
+- [Model-Based Thompson Sampling for Frequency and Rate Selection in Underwater Acoustic Communications](https://ieeexplore.ieee.org/document/10061446).
