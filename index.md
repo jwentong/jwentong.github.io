@@ -117,6 +117,7 @@ Interested candidates are welcome to contact me at [eejwentong@szu.edu.cn](mailt
 <div id="news-window" class="news-window" role="region" aria-label="What's New" tabindex="0" markdown="1">
 
 {: .text-justify}
+- [12/2026] Our paper, "*LDCO: Evidence-Grounded Preference Transfer for User-Side Cold-Start Recommendation*," has been accepted by ICLR 2027. Congrats to Tiance! 
 - [12/2026] Our paper, "*Wireless Personal Agent: Extending Wireless Intelligence from Networks to Terminals*," has been accepted by IEEE Wireless Communications. Congrats to Jiedan! [Paper](https://arxiv.org/abs/2606.23255).
 - [12/2026] Explore [AgenticClassPilot](https://agenticclasspilot.com/), our AI education platform for teaching and learning, and [WirelessAgent](https://wirelessagent.plus/), our AI assistant for wireless communications. Course resources are available in the Teaching and AI Education section below.
 - [10/2026] <strong style="color: #c62828;">Our paper "WirelessLLM: Empowering Large Language Models Towards Wireless Intelligence" received the JCIN Best Paper Award!</strong> [Paper](https://arxiv.org/abs/2405.17053).
