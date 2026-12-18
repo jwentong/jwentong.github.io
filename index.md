@@ -20,6 +20,7 @@ Hello! I am Jingwen Tong, an Assistant Professor in the College of Electronics a
 
 ---
 ### Research Topics
+
 {: .text-justify}
 My research focuses on 3D radio map construction, large language model-based agents, and sequential decision-making for wireless networks. I am interested in connecting wireless environment understanding with learning and resource management under uncertainty.
 
