@@ -23,9 +23,9 @@ Hello! I am Jingwen Tong, an Assistant Professor in the College of Electronics a
 {: .text-justify}
 My research focuses on 3D radio map construction, large language model-based agents, and sequential decision-making for wireless networks. I am interested in connecting wireless environment understanding with learning and resource management under uncertainty.
 
-- **3D Radio Map Construction** — We leverage 3D Gaussian Splatting and field reconstruction to build high-precision radio maps and enable vision-wireless integrated sensing.
-- **Large Language Model-based Agent** — We develop LLM-based agent workflows to automate wireless decision-making, network slicing, and resource management.
-- **Sequential Decision-Making and Resource Allocation** — We use Multi-Armed Bandits to learn under uncertainty, explore large action spaces efficiently, and optimize wireless resources.
+- **3D Radio Map Construction.** We leverage 3D Gaussian Splatting and field reconstruction to build high-precision radio maps and enable vision-wireless integrated sensing.
+- **Large Language Model-based Agent.** We develop LLM-based agent workflows to automate wireless decision-making, network slicing, and resource management.
+- **Sequential Decision-Making and Resource Allocation.** We use Multi-Armed Bandits to learn under uncertainty, explore large action spaces efficiently, and optimize wireless resources.
 
 ---
 ### Open Positions and Graduate Opportunities
