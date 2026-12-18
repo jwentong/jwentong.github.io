@@ -18,12 +18,10 @@ College of Electronics and Information Engineering
 {: .text-justify}
 Hello! I am Jingwen Tong, an Assistant Professor in the College of Electronics and Information Engineering at Shenzhen University. Before that, I was a Post-Doctoral Fellow in the Department of Electronic and Computer Engineering at The Hong Kong University of Science and Technology (HKUST). Also, I was a visiting scholar at the University of Houston, USA, in 2020. I obtained my Ph.D. degree from the School of Informatics at Xiamen University in 2022, and the M.Phil. in Electrical Engineering from Ningbo University in 2018, and the B.E. in Communication Engineering from China Jiliang University in 2015.
 
-{: .text-justify}
-My research focuses on 3D radio map construction, large language model-based agents, and sequential decision-making for wireless networks. I am interested in connecting wireless environment understanding with learning and resource management under uncertainty.
-
-
 ---
 ### Research Topics
+{: .text-justify}
+My research focuses on 3D radio map construction, large language model-based agents, and sequential decision-making for wireless networks. I am interested in connecting wireless environment understanding with learning and resource management under uncertainty.
 
 - **3D Radio Map Construction** — We leverage 3D Gaussian Splatting and field reconstruction to build high-precision radio maps and enable vision-wireless integrated sensing.
 - **Large Language Model-based Agent** — We develop LLM-based agent workflows to automate wireless decision-making, network slicing, and resource management.
@@ -34,9 +32,9 @@ My research focuses on 3D radio map construction, large language model-based age
 
 I welcome motivated researchers and students interested in wireless communications and the intersection of AI and wireless networks.
 
-- **Postdoctoral researchers — 1 opening per year.** Research in wireless communications.
-- **Ph.D. students — 1 opening per year.** Research at the intersection of AI and wireless communications.
-- **Master's students — 2–3 openings per year.** Research in LLM agents and wireless communications.
+- **Postdoctoral researchers.** Research in wireless communications.
+- **Ph.D. students.** Research at the intersection of AI and wireless communications.
+- **Master's students  (2–3 openings per year).** Research in LLM agents and wireless communications.
 
 Interested candidates are welcome to contact me at [eejwentong@szu.edu.cn](mailto:eejwentong@szu.edu.cn) or [jwentong@foxmail.com](mailto:jwentong@foxmail.com) to discuss research interests and opportunities.
 
