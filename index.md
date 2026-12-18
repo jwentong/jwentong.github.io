@@ -30,7 +30,7 @@ My research focuses on 3D radio map construction, large language model-based age
 ---
 ### Open Positions and Graduate Opportunities
 
-I welcome motivated researchers and students interested in wireless communications and the intersection of AI and wireless networks.
+I welcome motivated researchers and students interested in wireless communications and the intersection of AI and wireless networks to join our group.
 
 - **Postdoctoral researchers.** Research in wireless communications.
 - **Ph.D. students.** Research at the intersection of AI and wireless communications.
