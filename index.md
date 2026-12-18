@@ -22,8 +22,9 @@ Hello! I am Jingwen Tong, an Assistant Professor in the College of Electronics a
 ### Research Topics
 
 {: .text-justify}
-My research focuses on 3D radio map construction, large language model-based agents, and sequential decision-making for wireless networks. I am interested in connecting wireless environment understanding with learning and resource management under uncertainty.
+My research focuses on 3D radio map construction, large language model-based agents, and sequential decision-making for wireless networks. I am broadly interested in building learning systems that make sequential decisions under uncertainty, efficiently explore large action spaces, and achieve robust performance in real-world networked environments.
 
+{: .text-justify}
 - **3D Radio Map Construction.** We leverage 3D Gaussian Splatting and field reconstruction to build high-precision radio maps and enable vision-wireless integrated sensing.
 - **Large Language Model-based Agent.** We develop LLM-based agent workflows to automate wireless decision-making, network slicing, and resource management.
 - **Sequential Decision-Making and Resource Allocation.** We use Multi-Armed Bandits to learn under uncertainty, explore large action spaces efficiently, and optimize wireless resources.
@@ -31,12 +32,15 @@ My research focuses on 3D radio map construction, large language model-based age
 ---
 ### Open Positions and Graduate Opportunities
 
+{: .text-justify}
 I welcome motivated researchers and students interested in wireless communications and the intersection of AI and wireless networks to join our group.
 
+{: .text-justify}
 - **Postdoctoral researchers.** Research in wireless communications.
 - **Ph.D. students.** Research at the intersection of AI and wireless communications.
 - **Master's students  (2–3 openings per year).** Research in LLM agents and wireless communications.
 
+{: .text-justify}
 Interested candidates are welcome to contact me at [eejwentong@szu.edu.cn](mailto:eejwentong@szu.edu.cn) or [jwentong@foxmail.com](mailto:jwentong@foxmail.com) to discuss research interests and opportunities.
 
 ---
