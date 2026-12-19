@@ -11,7 +11,7 @@ permalink: /service/
 ### About Me
 
 {: .text-justify}
-Hello! I am Jingwen Tong, an Assistant Professor in the College of Electronics and Information Engineering at Shenzhen University. Before that, I was a Post-Doctoral Fellow in the Department of Electronic and Computer Engineering at The Hong Kong University of Science and Technology (HKUST), working with Prof. Jun Zhang and collaborating closely with Prof. Khaled Ben Letaief. From 2019 to 2020, I was also a visiting scholar at the University of Houston, USA. I obtained my Ph.D. degree from the School of Informatics at Xiamen University in 2022, and the M.Phil. in Electrical Engineering from Ningbo University in 2018, and the B.E. in Communication Engineering from China Jiliang University in 2015.
+Hello! I am Jingwen Tong, an Assistant Professor in the College of Electronics and Information Engineering at Shenzhen University. Before that, I was a Post-Doctoral Fellow in the Department of Electronic and Computer Engineering at The Hong Kong University of Science and Technology (HKUST), working with Prof. Jun Zhang and collaborating closely with Prof. Khaled Ben Letaief. From 2019 to 2020, I was also a visiting scholar at the University of Houston, USA, working with Prof. Zhu Han. I obtained my Ph.D. degree from the School of Informatics at Xiamen University in 2022 supervised by Prof. Liqun Fu, and the M.Phil. in Electrical Engineering from Ningbo University in 2018 supervised by Prof. Ming Jin, and the B.E. in Communication Engineering from China Jiliang University in 2015.
 
 
 {: .text-justify}
