@@ -10,8 +10,10 @@ permalink: /mab/
 {: .text-justify}
 Our group at Shenzhen University studies learning and decision-making for intelligent wireless networks. Our research brings together multi-armed bandits, LLM-based agents, and 3D Gaussian splatting for wireless environment modeling.
 
+{: .text-justify}
 We are interested in how wireless systems can learn from limited observations, use domain knowledge and computational tools, and adapt their decisions to changing environments and user needs. Our work connects online resource allocation, agent-based network intelligence, and spatial models of radio propagation. Together, these directions link the information a network observes with the decisions it makes.
 
+{: .text-justify}
 Our projects span network-side resource management and terminal-side personalized services. Representative applications include WiFi 7 multi-link channel allocation, cooperative resource allocation, wireless agent evaluation, and radio map reconstruction. We share representative papers, available research code, and the WirelessAgent platform below.
 
 ### Group News
@@ -20,17 +22,17 @@ Our projects span network-side resource management and terminal-side personalize
 
 ---
 
-### Students
+### Graduate Students
 
 - **Yanchao Huang**<br>
-  Master's student, enrolled in 2026.<br>
-  B.S., Shenzhen University.
+  Master's student, enrolled in 2026 (B.S., Shenzhen University).
 
 - **Fei Liu**<br>
-  Master's student, enrolled in 2026.<br>
-  B.S., South-Central Minzu University.
+  Master's student, enrolled in 2026 (B.S., South-Central Minzu University).
 
 ---
+
+
 
 ### Research
 
