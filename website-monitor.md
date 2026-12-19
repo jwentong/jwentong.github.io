@@ -1,5 +1,7 @@
 ---
 layout: archive
+lang: en
+translation_url: /zh/monitor/
 author_profile: true
 title: Website Monitor
 permalink: /monitor/

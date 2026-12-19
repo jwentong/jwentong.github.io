@@ -1,6 +1,10 @@
 <meta charset="utf-8">
 
 {% include seo.html %}
+{% if page.translation_url %}
+  <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ site.data.locales[page.lang].other_lang }}" href="{{ page.translation_url | absolute_url }}">
+{% endif %}
 
 {% unless site.atom_feed.hide %}
   <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">

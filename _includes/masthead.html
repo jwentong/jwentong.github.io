@@ -1,31 +1,42 @@
 {% capture logo_path %}{{ site.logo }}{% endcapture %}
+{% assign nav_language = include.lang | default: 'en' %}
+{% assign nav_text = site.data.locales[nav_language] %}
+{% assign nav_title = nav_text.site_title | default: site.masthead_title | default: site.title %}
+{% assign nav_subtitle = nav_text.site_subtitle | default: site.subtitle %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         {% unless logo_path == empty %}
-          <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
+          <a class="site-logo" href="{{ nav_text.home_url | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ nav_title }}"></a>
         {% endunless %}
-        <a class="site-title" href="{{ '/' | relative_url }}">
-          {{ site.masthead_title | default: site.title }}
-          {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
+        <a class="site-title" href="{{ nav_text.home_url | relative_url }}">
+          {{ nav_title }}
+          {% if nav_subtitle %}<span class="site-subtitle">{{ nav_subtitle }}</span>{% endif %}
         </a>
         <ul class="visible-links">
           {%- for link in site.data.navigation.main -%}
             <li class="masthead__menu-item">
-              <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %}>{{ link.title }}</a>
+              {% if nav_language == 'zh-CN' %}
+                <a href="{{ link.url_zh | relative_url }}">{{ link.title_zh }}</a>
+              {% else %}
+                <a href="{{ link.url | relative_url }}"{% if link.description %} title="{{ link.description }}"{% endif %}>{{ link.title }}</a>
+              {% endif %}
             </li>
           {%- endfor -%}
+          {% if include.translation_url %}
+            <li class="masthead__menu-item"><a class="language-switch" href="{{ include.translation_url | relative_url }}" lang="{{ nav_text.other_lang }}" hreflang="{{ nav_text.other_lang }}" aria-label="{{ nav_text.switch_label }}">{{ nav_text.switch_text }}</a></li>
+          {% endif %}
         </ul>
         {% if site.search == true %}
         <button class="search__toggle" type="button">
-          <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>
+          <span class="visually-hidden">{{ site.data.ui-text[nav_language].search_label | default: "Toggle search" }}</span>
           <i class="fas fa-search"></i>
         </button>
         {% endif %}
         <button class="greedy-nav__toggle hidden" type="button">
-          <span class="visually-hidden">{{ site.data.ui-text[site.locale].menu_label | default: "Toggle menu" }}</span>
+          <span class="visually-hidden">{{ site.data.ui-text[nav_language].menu_label | default: "Toggle menu" }}</span>
           <div class="navicon"></div>
         </button>
         <ul class="hidden-links hidden"></ul>

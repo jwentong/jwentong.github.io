@@ -1,5 +1,7 @@
 ---
 layout: archive
+lang: en
+translation_url: /zh/service/
 author_profile: true
 title: Service
 permalink: /service/

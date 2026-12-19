@@ -1,0 +1,40 @@
+en:
+  locale: en-US
+  home_url: /
+  monitor_url: /monitor/
+  other_lang: zh-CN
+  switch_text: 中文
+  switch_label: 切换到当前页面的中文版本
+  monitor_label: Website Monitor
+  monitor_title: Private website monitoring dashboard
+  contact: Please feel free to contact me
+  emails: Emails
+  address: Address
+  office: Room 3112A, Academic Building, HKUST
+  city: Clear Water Bay, Kowloon, NT, Hong Kong
+  motto: 'Perseverance can carve even metal and stone. — Xunzi'
+zh-CN:
+  locale: zh-CN
+  home_url: /zh/
+  monitor_url: /zh/monitor/
+  other_lang: en
+  switch_text: English
+  switch_label: Switch this page to English
+  site_title: 欢迎访问童景文的个人主页
+  site_subtitle: 大语言模型智能体、多臂老虎机与无线网络
+  author_name: 童景文 博士
+  author_bio: 深圳大学助理教授
+  author_location: 中国，深圳
+  monitor_label: 网站监测
+  monitor_title: 私有网站监测看板
+  contact: 欢迎联系我
+  emails: 邮箱
+  address: 地址
+  office: 香港科技大学学术楼 3112A 室
+  city: 香港新界西贡清水湾
+  motto: 锲而不舍，金石可镂。——《荀子·劝学》
+  link_labels:
+    Research Group: 课题组
+    Google Scholar: 谷歌学术
+    LinkedIn Homepage: 领英主页
+    GitHub Repository: GitHub 仓库

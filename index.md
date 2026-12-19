@@ -1,5 +1,7 @@
 ---
 layout: archive
+lang: en
+translation_url: /zh/
 author_profile: true
 ---
 

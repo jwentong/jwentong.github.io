@@ -1,13 +1,19 @@
 # main links
 main:
   - title: "Home"
-    url: https://jwentong.github.io/
+    title_zh: "首页"
+    url: /
+    url_zh: /zh/
   - title: "About Me"
+    title_zh: "关于我"
     url: /service/ 
+    url_zh: /zh/service/
   - title: "Publication"
+    title_zh: "论文成果"
     url: /honor/ 
+    url_zh: /zh/honor/
   - title: "Group"
+    title_zh: "课题组"
     url: /mab/ 
-  - title: "Google Scholar"
-    url: https://scholar.google.com/citations?user=4Bvv2zMAAAAJ&hl=zh-CN
+    url_zh: /zh/mab/
 

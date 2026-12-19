@@ -1,5 +1,7 @@
 ---
 layout: archive
+lang: en
+translation_url: /zh/mab/
 author_profile: true
 title: Group
 permalink: /mab/

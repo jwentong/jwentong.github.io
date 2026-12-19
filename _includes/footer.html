@@ -1,16 +1,15 @@
-<div class="page__footer-follow">
-</div>
-
-
-<table border="0">
-<tr>
-<td> <div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}.</div>  
-</td>
-<td>锲而含之，朽木不折；锲而不舍，金石可镂。——《荀子劝学》 </td>
-<td><a href="{{ '/monitor/' | relative_url }}" class="site-monitor-link" title="Private website monitoring dashboard">Website Monitor</a></td>
-<td> <b>Please feel free to contact me</b> <br> Emails: <a href="mailto:eejwentong@szu.edu.cn">eejwentong@szu.edu.cn</a>; <a href="mailto:jwentong@foxmail.com">jwentong@foxmail.com</a> <br>Address：Room 3112A, Academic Building, HKUST, <br>Clear Water Bay, Kowloon, NT, Hong Kong<br> </td>
-</tr>
+{% assign footer_language = include.lang | default: 'en' %}
+{% assign footer_text = site.data.locales[footer_language] %}
+<div class="page__footer-follow"></div>
+<table class="site-footer-table" border="0">
+  <tr>
+    <td><div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}.</div></td>
+    <td>{{ footer_text.motto }}</td>
+    <td><a href="{{ footer_text.monitor_url | relative_url }}" class="site-monitor-link" title="{{ footer_text.monitor_title }}">{{ footer_text.monitor_label }}</a></td>
+    <td>
+      <b>{{ footer_text.contact }}</b><br>
+      {{ footer_text.emails }} <a href="mailto:eejwentong@szu.edu.cn">eejwentong@szu.edu.cn</a>, <a href="mailto:jwentong@foxmail.com">jwentong@foxmail.com</a><br>
+      {{ footer_text.address }} {{ footer_text.office }}<br>{{ footer_text.city }}
+    </td>
+  </tr>
 </table>
-
-
-

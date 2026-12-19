@@ -48,3 +48,28 @@ search: false
     }
   }
 }
+
+.greedy-nav .language-switch {
+  font-weight: 600;
+}
+
+// 双语联系方式长度不同，小屏页脚逐项排列，避免表格撑宽页面。
+.site-footer-table td {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 767px) {
+  .site-footer-table,
+  .site-footer-table tbody,
+  .site-footer-table tr,
+  .site-footer-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .site-footer-table td {
+    padding: 0.4em 0;
+    border: 0;
+  }
+}

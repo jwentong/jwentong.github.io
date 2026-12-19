@@ -19,7 +19,7 @@
 {% endif %}
 
 {% include analytics.html %}
-{% if page.url == '/' %}
+{% if page.url == '/' or page.url == '/zh/' %}
   <script src="{{ '/assets/js/news-window.js' | relative_url }}" defer></script>
 {% endif %}
 {% if site.monitor_url and site.monitor_url != '' %}

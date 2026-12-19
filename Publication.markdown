@@ -1,5 +1,7 @@
 ---
 layout: archive
+lang: en
+translation_url: /zh/honor/
 author_profile: true
 title: Publications
 permalink: /honor/
