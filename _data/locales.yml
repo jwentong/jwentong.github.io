@@ -10,8 +10,8 @@ en:
   contact: Please feel free to contact me
   emails: Emails
   address: Address
-  office: Room 3112A, Academic Building, HKUST
-  city: Clear Water Bay, Kowloon, NT, Hong Kong
+  office: Room N201, Zhixin Building, Canghai Campus, Shenzhen University
+  city: Nanshan District, Shenzhen, China
   motto: 'Perseverance can carve even metal and stone. — Xunzi'
 zh-CN:
   locale: zh-CN
@@ -30,8 +30,8 @@ zh-CN:
   contact: 欢迎联系我
   emails: 邮箱
   address: 地址
-  office: 香港科技大学学术楼 3112A 室
-  city: 香港新界西贡清水湾
+  office: 深圳市南山区深圳大学沧海校区致信楼 N201
+  city: ''
   motto: 锲而不舍，金石可镂。——《荀子·劝学》
   link_labels:
     Research Group: 课题组
