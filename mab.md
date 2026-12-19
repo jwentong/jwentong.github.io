@@ -18,6 +18,7 @@ Our projects span network-side resource management and terminal-side personalize
 
 ### Group News
 
+{: .text-justify}
 - **2026 intake** — Welcome to **Yanchao Huang** and **Fei Liu**, who joined our group as master's students in 2026! We look forward to exploring wireless communications and AI together.
 
 ---
@@ -47,10 +48,12 @@ We study how 3D Gaussian Splatting (3D-GS) and radiance-field-inspired reconstru
 {: .text-justify}
 Our work progresses from wireless radiation field reconstruction in WRF-GS to unified visual and wireless sensing for 3D radio map construction. We also investigate cross-frequency reconstruction through XFreq-GS, connecting shared scene structure with frequency-dependent propagation characteristics. These directions support channel characterization, network planning, and vision-wireless integrated sensing.
 
+{: .text-justify}
 In WRF-GS, spatial Gaussian primitives and learned propagation models represent the wireless radiation field and support spatial spectrum synthesis at new locations. This connects field reconstruction with efficient queries of wireless environment information.
 
 **Representative work**
 
+{: .text-justify}
 - [WRF-GS — Wireless Radiation Field Reconstruction with 3D Gaussian Splatting](https://arxiv.org/abs/2412.04832). [Code](https://github.com/wenchaozheng/WRF-GSplus).
 - [Bridging Visual and Wireless Sensing via a Unified Radiation Field for 3D Radio Map Construction](https://www.nature.com/articles/s44459-026-00067-6).
 - [XFreq-GS — Cross-Frequency Wireless Radiation Field Reconstruction with 3D Gaussian Splatting](https://arxiv.org/abs/2605.11432).
