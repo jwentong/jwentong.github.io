@@ -32,14 +32,14 @@ My research focuses on 3D radio map construction, large language model-based age
 - **Sequential Decision-Making and Resource Allocation.** We use Multi-Armed Bandits to learn under uncertainty, explore large action spaces efficiently, and optimize wireless resources.
 
 ---
-### Open Positions and Graduate Opportunities
+### Open Positions
 
 {: .text-justify}
 I welcome motivated researchers and students interested in wireless communications and the intersection of AI and wireless networks to join our group.
 
 {: .text-justify}
 - **Postdoctoral researchers.** Research in wireless communications.
-- **Ph.D. students.** Research at the intersection of AI and wireless communications.
+- **Ph.D. students (1 per year).** Research at the intersection of AI and wireless communications.
 - **Master's students  (2–3 openings per year).** Research in LLM agents and wireless communications.
 
 {: .text-justify}
